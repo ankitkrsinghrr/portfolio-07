@@ -489,7 +489,12 @@ main {
 
 
 
-
+.experience-item,
+.experience-item p,
+.experience-item span,
+.experience-item h4 {
+  color: #ffffff;
+}
 
 /*-----------------------------------*\
   #ABOUT
